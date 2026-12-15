@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "title": "Видеокарта ASUS GeForce RTX 5080 ROG Astral OC Edition",
+    "category": "top",
+    "price": 164990,
+    "isAvailable": true,
+    "image": "asus-rtx-5080",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": "hit",
+    "description": "Флагманская видеокарта для игр в 4K.",
+    "chip": "GeForce RTX 5080",
+    "memory": "16 ГБ GDDR7",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Флагманская видеокарта ASUS на графическом чипе GeForce RTX 5080 с эффективной системой охлаждения ROG Astral. Подходит для игр в 4K и работы с графикой.",
+    "rating": 4.9,
+    "reviews": 128
+  },
+  {
+    "id": 2,
+    "title": "Видеокарта GIGABYTE GeForce RTX 5070 WINDFORCE OC SFF",
+    "category": "top",
+    "price": 68990,
+    "isAvailable": true,
+    "image": "gigabyte-rtx-5070",
+    "sizes": [
+      320,
+      640,
+      1000
+    ],
+    "badge": "new",
+    "description": "Видеокарта для уверенного гейминга в 1440p.",
+    "chip": "GeForce RTX 5070",
+    "memory": "12 ГБ GDDR7",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Производительная видеокарта GIGABYTE с системой охлаждения WINDFORCE для уверенного гейминга в 1440p.",
+    "rating": 4.8,
+    "reviews": 96
+  },
+  {
+    "id": 3,
+    "title": "Видеокарта PowerColor AMD Radeon RX 9060 XT Reaper",
+    "category": "middle",
+    "price": 44990,
+    "isAvailable": true,
+    "image": "powercolor-rx-9060-xt",
+    "sizes": [
+      320,
+      640,
+      1000
+    ],
+    "badge": null,
+    "description": "Видеокарта на архитектуре RDNA для игр и работы.",
+    "chip": "Radeon RX 9060 XT",
+    "memory": "16 ГБ GDDR6",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Видеокарта PowerColor на архитектуре AMD RDNA с компактным кулером Reaper для игр и работы.",
+    "rating": 4.6,
+    "reviews": 54
+  },
+  {
+    "id": 4,
+    "title": "Видеокарта KFA2 GeForce RTX 5060 ROCK(X) OC 2FAN RGB White",
+    "category": "middle",
+    "price": 37990,
+    "isAvailable": true,
+    "image": "kfa2-rtx-5060",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": "new",
+    "description": "Видеокарта с подсветкой RGB и тихим охлаждением.",
+    "chip": "GeForce RTX 5060",
+    "memory": "8 ГБ GDDR7",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Видеокарта KFA2 с подсветкой RGB и двумя вентиляторами для тихой работы в играх.",
+    "rating": 4.7,
+    "reviews": 73
+  },
+  {
+    "id": 5,
+    "title": "Видеокарта Palit GeForce RTX 5060 Dual",
+    "category": "middle",
+    "price": 35990,
+    "isAvailable": true,
+    "image": "palit-rtx-5060",
+    "sizes": [
+      320,
+      640,
+      1000
+    ],
+    "badge": null,
+    "description": "Видеокарта для игр в Full HD.",
+    "chip": "GeForce RTX 5060",
+    "memory": "8 ГБ GDDR7",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Видеокарта Palit с двойным охлаждением для стабильного гейминга в Full HD.",
+    "rating": 4.5,
+    "reviews": 141
+  },
+  {
+    "id": 6,
+    "title": "Видеокарта GIGABYTE GeForce RTX 5050 WINDFORCE OC",
+    "category": "middle",
+    "price": 32990,
+    "isAvailable": true,
+    "image": "gigabyte-rtx-5050",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": null,
+    "description": "Компактная видеокарта для игр в Full HD.",
+    "chip": "GeForce RTX 5050",
+    "memory": "8 ГБ GDDR6",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Компактная видеокарта GIGABYTE WINDFORCE для игр в Full HD и офисных задач.",
+    "rating": 4.4,
+    "reviews": 38
+  },
+  {
+    "id": 7,
+    "title": "Видеокарта MSI GeForce RTX 5050 VENTUS 2X OC",
+    "category": "middle",
+    "price": 31990,
+    "isAvailable": false,
+    "image": "msi-rtx-5050",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": null,
+    "description": "Видеокарта для игр и работы с графикой.",
+    "chip": "GeForce RTX 5050",
+    "memory": "8 ГБ GDDR6",
+    "interface": "PCIe 5.0",
+    "fullDescription": "Видеокарта MSI VENTUS с двумя вентиляторами для игр и работы с графикой.",
+    "rating": 4.3,
+    "reviews": 22
+  },
+  {
+    "id": 8,
+    "title": "Видеокарта KFA2 GeForce RTX 3050 X Black",
+    "category": "budget",
+    "price": 24990,
+    "isAvailable": true,
+    "image": "kfa2-rtx-3050",
+    "sizes": [
+      320,
+      640,
+      1000
+    ],
+    "badge": "discount",
+    "description": "Видеокарта для игр в Full HD и монтажа.",
+    "chip": "GeForce RTX 3050",
+    "memory": "8 ГБ GDDR6",
+    "interface": "PCIe 4.0",
+    "fullDescription": "Видеокарта KFA2 для игр в Full HD и монтажа видео.",
+    "rating": 4.2,
+    "reviews": 187
+  },
+  {
+    "id": 9,
+    "title": "Видеокарта MSI GeForce GT 1030 AERO ITX OC",
+    "category": "budget",
+    "price": 8990,
+    "isAvailable": true,
+    "image": "msi-gt-1030",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": "discount",
+    "description": "Видеокарта для офисных задач и медиацентра.",
+    "chip": "GeForce GT 1030",
+    "memory": "2 ГБ GDDR5",
+    "interface": "PCIe 3.0",
+    "fullDescription": "Компактная видеокарта MSI для офисных задач и сборки медиацентра.",
+    "rating": 4.1,
+    "reviews": 64
+  },
+  {
+    "id": 10,
+    "title": "Видеокарта KFA2 GeForce GT 710",
+    "category": "budget",
+    "price": 4990,
+    "isAvailable": false,
+    "image": "kfa2-gt-710",
+    "sizes": [
+      320,
+      500
+    ],
+    "badge": null,
+    "description": "Видеокарта для сборки офисного ПК.",
+    "chip": "GeForce GT 710",
+    "memory": "2 ГБ DDR3",
+    "interface": "PCIe 2.0",
+    "fullDescription": "Бюджетная видеокарта KFA2 для офисного ПК и вывода изображения.",
+    "rating": 3.8,
+    "reviews": 210
+  }
+]
