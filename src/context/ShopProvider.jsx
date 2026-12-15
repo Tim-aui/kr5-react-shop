@@ -3,11 +3,6 @@ import { ShopContext } from './ShopContext.js';
 import { useLocalStorage } from '../hooks/useLocalStorage.js';
 import { getCartCount, getPromoPercent } from '../utils/cartUtils.js';
 
-/*
-  Корзина хранит только { id, quantity } — цены и названия берутся
-  из актуальных данных API, поэтому при изменении цены на «сервере»
-  корзина покажет новую цену.
-*/
 export function ShopProvider({ children }) {
   const [cartItems, setCartItems] = useLocalStorage('kr5-cart', []);
   const [promoCode, setPromoCode] = useLocalStorage('kr5-promo', '');
@@ -51,7 +46,6 @@ export function ShopProvider({ children }) {
     setPromoCode('');
   }, [setCartItems, setPromoCode]);
 
-  // Возвращает true, если промокод принят.
   const applyPromo = useCallback(
     (code) => {
       const normalized = code.trim().toUpperCase();

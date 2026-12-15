@@ -7,7 +7,6 @@ import ProductSkeleton from '../components/ProductSkeleton.jsx';
 import { useProducts } from '../hooks/useProducts.js';
 import { useShop } from '../hooks/useShop.js';
 
-// Избранное: id товаров хранятся в контексте и localStorage.
 function FavoritesPage() {
   const { products, isLoading, error, reload } = useProducts();
   const { favoriteIds } = useShop();

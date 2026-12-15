@@ -19,12 +19,6 @@ import {
 
 const DRAFT_KEY = 'kr5-order-draft';
 
-/*
-  Начальные значения формы:
-  1) черновик из localStorage (если пользователь уже начинал заполнять);
-  2) параметры адреса: /order?product=3 — со страницы товара,
-     /order?topic=cart — из корзины.
-*/
 function getInitialValues(searchParams) {
   const draft = readStorage(DRAFT_KEY, {});
   const values = { ...INITIAL_ORDER_VALUES, ...draft, agreement: false };
@@ -44,11 +38,6 @@ function getInitialValues(searchParams) {
   return values;
 }
 
-/*
-  Форма заявки — controlled-форма:
-  все значения хранятся в одном объекте state values,
-  каждое поле получает value из state и меняет его через handleChange.
-*/
 function OrderPage() {
   const [searchParams] = useSearchParams();
   const { products, isLoading: productsLoading } = useProducts();
@@ -57,14 +46,13 @@ function OrderPage() {
   const [values, setValues] = useState(() => getInitialValues(searchParams));
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState({});
-  const [status, setStatus] = useState('idle'); // idle | submitting | success | error
+  const [status, setStatus] = useState('idle');
   const [message, setMessage] = useState('');
   const formRef = useRef(null);
 
   const cartProducts = getCartProducts(cartItems, products);
   const cartTotals = calculateTotals(cartProducts, promoCode);
 
-  // Черновик формы: сохраняем при каждом изменении (кроме согласия).
   useEffect(() => {
     if (status === 'success') {
       return;
@@ -80,7 +68,6 @@ function OrderPage() {
     }
   }, [values, status]);
 
-  // Дополнительная проверка, которую нельзя сделать без данных корзины.
   function validateAll(currentValues) {
     const result = validateOrderForm(currentValues);
 
@@ -116,8 +103,6 @@ function OrderPage() {
     if (name === 'phone') {
       nextValue = formatPhone(value);
 
-      // При стирании (Backspace) не возвращаем обратно скобку/дефис в конце,
-      // иначе удалить символ форматирования было бы невозможно.
       if (value.length < values.phone.length) {
         nextValue = nextValue.replace(/\D+$/, '');
       }
@@ -131,12 +116,10 @@ function OrderPage() {
       setMessage('');
     }
 
-    // Ошибку показываем «вживую» только для полей, которые пользователь уже трогал.
     if (touched[name] || errors[name]) {
       updateFieldError(name, nextValues);
     }
 
-    // При смене темы товар становится обязательным/необязательным — перепроверяем его.
     if (name === 'topic' && (touched.product || errors.product)) {
       updateFieldError('product', nextValues);
     }
@@ -159,7 +142,6 @@ function OrderPage() {
       setStatus('error');
       setMessage('Проверьте правильность заполнения полей формы.');
 
-      // Фокус на первое поле с ошибкой.
       const firstInvalid = Object.keys(INITIAL_ORDER_VALUES).find((name) => validationErrors[name]);
       formRef.current?.elements[firstInvalid]?.focus();
       return;

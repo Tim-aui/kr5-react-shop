@@ -93,7 +93,6 @@ body {
 }
 
 .product-table--compare thead {
-
   position: absolute;
   width: 1px;
   height: 1px;
@@ -145,7 +144,6 @@ body {
 }
 
 @media (min-width: 480px) {
-
   .hero__actions {
     flex-direction: row;
     flex-wrap: wrap;
@@ -162,7 +160,6 @@ body {
 }
 
 @media (min-width: 600px) {
-
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -303,7 +300,6 @@ body {
 }
 
 @media (min-width: 1024px) {
-
   .hero {
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -365,7 +361,6 @@ body {
 }
 
 @media (min-width: 1440px) {
-
   :root {
     --container-width: 1280px;
   }

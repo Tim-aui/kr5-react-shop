@@ -1,9 +1,3 @@
-/*
-  Валидация формы заявки. Функция validateOrderForm принимает объект
-  значений формы и возвращает объект ошибок { имяПоля: 'текст ошибки' }.
-  Пустой объект означает, что форма заполнена верно.
-*/
-
 export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 export const PHONE_PATTERN = /^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/;
 export const NAME_PATTERN = /^[A-Za-zА-Яа-яЁё\s-]+$/;
@@ -51,7 +45,6 @@ export function validateField(name, values) {
       return value === '' ? 'Выберите тему заявки.' : '';
 
     case 'product':
-      // Товар обязателен только для темы «Заказ товара».
       return values.topic === 'product' && value === '' ? 'Выберите товар.' : '';
 
     case 'comment':
@@ -80,10 +73,6 @@ export function validateOrderForm(values) {
   return errors;
 }
 
-/*
-  Маска телефона: из любых введённых цифр собирает строку
-  вида +7 (900) 000-00-00. Ведущие 7 или 8 считаются кодом страны.
-*/
 export function formatPhone(rawValue) {
   let digits = rawValue.replace(/\D/g, '');
 

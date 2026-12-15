@@ -17,7 +17,6 @@ const ADVANTAGES = [
 function HomePage() {
   const { products, isLoading, error, reload } = useProducts();
 
-  // Популярные товары — товары с бейджем «Хит», «Новинка» или «Скидка».
   const popularProducts = products.filter((product) => product.badge).slice(0, 3);
 
   return (

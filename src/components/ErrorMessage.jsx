@@ -1,4 +1,3 @@
-// Сообщение об ошибке загрузки с кнопкой повторной загрузки.
 function ErrorMessage({ message, onRetry }) {
   return (
     <div className="error-box" role="alert">

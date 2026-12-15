@@ -1,4 +1,3 @@
-// Рейтинг товара звёздами: заполненная часть — ширина в процентах.
 function Rating({ value, reviews }) {
   const percent = Math.round((value / 5) * 100);
 

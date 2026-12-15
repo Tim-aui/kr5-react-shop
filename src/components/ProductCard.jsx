@@ -5,11 +5,6 @@ import FavoriteButton from './FavoriteButton.jsx';
 import AddToCartButton from './AddToCartButton.jsx';
 import { BADGE_LABELS, formatPrice, getCategoryLabel } from '../utils/productUtils.js';
 
-/*
-  Карточка товара. Получает товар через props и только отображает его.
-  Аналог функции createProductCard() из catalog.js КР №4, но вместо
-  createElement/append используется JSX.
-*/
 function ProductCard({ product }) {
   const classNames = ['product-card'];
 

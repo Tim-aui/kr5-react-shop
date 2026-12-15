@@ -1,4 +1,3 @@
-// Заглушки карточек на время загрузки данных (skeleton-loader).
 function ProductSkeleton({ count = 6 }) {
   return (
     <div className="products-grid" aria-busy="true" aria-label="Загрузка товаров">

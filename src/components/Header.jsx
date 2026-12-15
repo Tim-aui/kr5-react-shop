@@ -15,11 +15,6 @@ function getNavLinkClass({ isActive }) {
   return isActive ? 'site-nav__link site-nav__link--active' : 'site-nav__link';
 }
 
-/*
-  Шапка сайта. Мобильное меню из КР №3–4 (main.js) переписано на state:
-  isMenuOpen управляет классом site-nav--open и aria-expanded.
-  NavLink сам подсвечивает активный раздел и ставит aria-current="page".
-*/
 function Header({ theme, onToggleTheme }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { cartCount, favoriteIds } = useShop();
@@ -29,10 +24,8 @@ function Header({ theme, onToggleTheme }) {
     favorites: favoriteIds.length,
   };
 
-  // Меню закрывается при переходе по любой ссылке.
   const closeMenu = () => setIsMenuOpen(false);
 
-  // Закрытие меню клавишей Escape.
   useEffect(() => {
     if (!isMenuOpen) {
       return undefined;

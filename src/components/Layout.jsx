@@ -5,18 +5,12 @@ import Footer from './Footer.jsx';
 import ScrollUpButton from './ScrollUpButton.jsx';
 import { useTheme } from '../hooks/useTheme.js';
 
-/*
-  Общий каркас всех страниц: шапка, <main> и подвал.
-  <Outlet /> — место, куда React Router подставляет текущую страницу.
-*/
 function Layout() {
   const { theme, toggleTheme } = useTheme();
   const { pathname } = useLocation();
   const mainRef = useRef(null);
   const isFirstRender = useRef(true);
 
-  // В SPA браузер не прокручивает страницу наверх при переходе —
-  // делаем это вручную и переводим фокус на <main> (для скринридеров).
   useEffect(() => {
     if (isFirstRender.current) {
       isFirstRender.current = false;

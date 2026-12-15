@@ -7,11 +7,9 @@
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
     <title>ПослеМайнинга — интернет-магазин видеокарт</title>
     <script>
-      // Класс .js нужен стилям мобильного меню из КР №3–4.
-      // Тема применяется до загрузки React, чтобы не было «мигания».
       document.documentElement.classList.add('js');
       try {
-        var savedTheme = localStorage.getItem('kr5-theme');
+        var savedTheme = JSON.parse(localStorage.getItem('kr5-theme'));
         if (savedTheme === 'dark' || savedTheme === 'light') {
           document.documentElement.dataset.theme = savedTheme;
         }

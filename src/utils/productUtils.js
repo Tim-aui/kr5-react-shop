@@ -1,9 +1,3 @@
-/*
-  Чистые функции для работы с товарами: форматирование, поиск,
-  фильтрация, сортировка, пагинация. Логика перенесена из catalog.js КР №4,
-  но теперь функции не трогают DOM — они принимают массив и возвращают новый.
-*/
-
 export const CATEGORIES = [
   { id: 'top', label: 'Топовые', description: 'Флагманы для 4K и 1440p' },
   { id: 'middle', label: 'Средний сегмент', description: 'Оптимальный выбор для Full HD и 1440p' },
@@ -58,7 +52,6 @@ export function filterByAvailability(products, onlyAvailable) {
   return onlyAvailable ? products.filter((product) => product.isAvailable) : products;
 }
 
-// Сортируется копия массива — исходный массив не меняется.
 export function sortProducts(products, sortType) {
   const sorted = [...products];
 

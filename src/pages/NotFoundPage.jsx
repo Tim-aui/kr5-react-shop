@@ -1,6 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
 
-// Страница 404 — маршрут path="*" в App.jsx ловит все неизвестные адреса.
 function NotFoundPage() {
   const { pathname } = useLocation();
 

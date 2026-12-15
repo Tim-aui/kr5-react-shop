@@ -11,11 +11,6 @@ import { CATEGORIES, getVisibleProducts, pluralizeProducts } from '../utils/prod
 
 const INITIAL_FILTERS = { query: '', sort: 'default', onlyAvailable: false };
 
-/*
-  Страница категории: /category/:categoryId.
-  Категория берётся из параметра маршрута (useParams),
-  поиск и сортировка внутри категории хранятся в useState.
-*/
 function CategoryPage() {
   const { categoryId } = useParams();
   const { products, isLoading, error, reload } = useProducts();

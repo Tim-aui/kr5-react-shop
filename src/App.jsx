@@ -10,10 +10,6 @@ import FavoritesPage from './pages/FavoritesPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 import './App.css';
 
-/*
-  Маршруты приложения. Все страницы вложены в Layout —
-  шапка и подвал общие, меняется только содержимое <main>.
-*/
 function App() {
   return (
     <Routes>

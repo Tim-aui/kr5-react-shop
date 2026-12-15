@@ -1,4 +1,3 @@
-// Постраничный вывод каталога. Номера страниц генерируются из totalPages.
 function Pagination({ currentPage, totalPages, onPageChange }) {
   if (totalPages <= 1) {
     return null;

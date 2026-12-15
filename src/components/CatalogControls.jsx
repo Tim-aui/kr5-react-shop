@@ -3,15 +3,6 @@ import { CATEGORIES, SORT_OPTIONS } from '../utils/productUtils.js';
 
 const desktopQuery = '(min-width: 1024px)';
 
-/*
-  Панель поиска, фильтрации и сортировки.
-  Компонент «глупый»: значения приходят через props (filters),
-  а изменения передаются наверх через onChange — состояние хранит CatalogPage.
-  Все поля controlled: value берётся из state, onChange обновляет state.
-
-  Как и в КР №4, на телефонах панель по умолчанию свёрнута,
-  а на desktop всегда раскрыта.
-*/
 function CatalogControls({ filters, onChange, onReset, hideCategory = false }) {
   const [isDesktop, setIsDesktop] = useState(() => window.matchMedia(desktopQuery).matches);
   const [isOpen, setIsOpen] = useState(isDesktop);

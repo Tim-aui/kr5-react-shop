@@ -14,7 +14,6 @@ const PAGE_SIZE = 6;
 
 const DEFAULT_FILTERS = { query: '', category: 'all', sort: 'default', onlyAvailable: false };
 
-// Состояние каталога <-> параметры адресной строки: /catalog?q=rtx&category=middle&sort=price-asc&page=2
 function readStateFromParams(params) {
   return {
     filters: {
@@ -36,20 +35,11 @@ function buildParams(filters, page, currentParams) {
   if (filters.onlyAvailable) params.set('available', '1');
   if (page > 1) params.set('page', String(page));
 
-  // служебный параметр режима проверки ошибок API сохраняем
   if (currentParams.get('apiError')) params.set('apiError', currentParams.get('apiError'));
 
   return params;
 }
 
-/*
-  Каталог товаров.
-
-  Фильтры и номер страницы хранятся в useState (поля формы — controlled),
-  а useEffect дублирует их в адресную строку. Поэтому фильтры
-  не сбрасываются при переходе на товар и обратно (кнопка «Назад»),
-  а ссылкой с выбранными фильтрами можно поделиться.
-*/
 function CatalogPage() {
   const { products, isLoading, error, reload } = useProducts();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -57,7 +47,6 @@ function CatalogPage() {
   const [filters, setFilters] = useState(() => readStateFromParams(searchParams).filters);
   const [page, setPage] = useState(() => readStateFromParams(searchParams).page);
 
-  // Синхронизация state -> URL (replace: не засоряем историю браузера при вводе).
   useEffect(() => {
     const nextParams = buildParams(filters, page, searchParams);
 
@@ -71,7 +60,7 @@ function CatalogPage() {
 
   function handleFilterChange(name, value) {
     setFilters((current) => ({ ...current, [name]: value }));
-    setPage(1); // при смене фильтра возвращаемся на первую страницу
+    setPage(1);
   }
 
   function handleReset() {

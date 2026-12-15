@@ -1,14 +1,8 @@
-/*
-  Расчёты корзины: количество, сумма, скидка по промокоду.
-  Промокоды те же, что в КР №4.
-*/
-
 export const PROMO_CODES = {
   STUDENT10: 10,
   MINING20: 20,
 };
 
-// Бесплатная доставка от этой суммы, иначе фиксированная стоимость.
 export const FREE_DELIVERY_FROM = 50000;
 export const DELIVERY_PRICE = 990;
 
@@ -16,8 +10,6 @@ export function getPromoPercent(code) {
   return PROMO_CODES[code?.trim().toUpperCase()] ?? 0;
 }
 
-// Соединяет позиции корзины { id, quantity } с данными товаров.
-// Товары, которых больше нет в каталоге, пропускаются.
 export function getCartProducts(cartItems, products) {
   return cartItems
     .map((item) => {

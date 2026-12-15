@@ -1,9 +1,5 @@
 import { Link } from 'react-router-dom';
 
-/*
-  Хлебные крошки. items — массив { label, to }; у последнего элемента
-  to не указывается — это текущая страница.
-*/
 function Breadcrumbs({ items }) {
   return (
     <nav className="breadcrumbs" aria-label="Хлебные крошки">

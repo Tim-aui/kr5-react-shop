@@ -13,11 +13,6 @@ function getInitialTheme() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-/*
-  Тёмная / светлая тема. Выбранная тема хранится в localStorage
-  и применяется через атрибут data-theme на <html>,
-  а CSS-переменные переопределяются в App.css.
-*/
 export function useTheme() {
   const [theme, setTheme] = useState(getInitialTheme);
 

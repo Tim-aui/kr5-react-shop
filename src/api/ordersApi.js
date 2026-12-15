@@ -1,11 +1,3 @@
-/*
-  API-слой для заявок.
-
-  В mock-режиме отправка имитируется: задержка 1 секунда, заявке
-  присваивается номер, она сохраняется в localStorage (история заявок).
-  При подключении backend (VITE_API_URL) заявка отправляется POST-запросом.
-*/
-
 import { readStorage, writeStorage } from '../utils/storage.js';
 
 const API_URL = import.meta.env.VITE_API_URL;

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 
-// Кнопка «Наверх» показывается только после прокрутки страницы.
 function ScrollUpButton() {
   const [isVisible, setIsVisible] = useState(false);
 

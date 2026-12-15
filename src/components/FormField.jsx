@@ -1,12 +1,3 @@
-/*
-  Универсальное поле формы: label + поле + подсказка + текст ошибки.
-  В зависимости от type рисует <input>, <select> или <textarea>.
-
-  Поле controlled: значение (value) и обработчик (onChange) приходят
-  из родителя через props, сам FormField состояния не хранит.
-  aria-invalid и aria-describedby связывают поле с текстом ошибки
-  для экранных дикторов.
-*/
 function FormField({
   label,
   name,

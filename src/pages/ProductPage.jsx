@@ -12,14 +12,6 @@ import { useProduct, useProducts } from '../hooks/useProducts.js';
 import { useShop } from '../hooks/useShop.js';
 import { BADGE_LABELS, formatPrice, getCategoryLabel, getSimilarProducts } from '../utils/productUtils.js';
 
-/*
-  Страница товара: /catalog/:productId.
-  useParams() достаёт productId из адреса, useProduct() загружает товар
-  через API-слой. Три состояния: загрузка, ошибка, товар не найден.
-
-  key={productId} пересоздаёт ProductDetails при переходе на другой товар
-  (например, из блока «Похожие товары»), чтобы сбросить количество и сообщения.
-*/
 function ProductPage() {
   const { productId } = useParams();
   return <ProductDetails key={productId} productId={productId} />;
@@ -66,7 +58,6 @@ function ProductDetails({ productId }) {
   const inCart = cartItems.find((item) => item.id === product.id)?.quantity ?? 0;
   const similarProducts = getSimilarProducts(products, product);
 
-  // Если на страницу пришли по прямой ссылке, истории в SPA нет — ведём в каталог.
   function handleBack() {
     if (location.key === 'default') {
       navigate('/catalog');

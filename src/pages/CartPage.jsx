@@ -9,11 +9,6 @@ import { useShop } from '../hooks/useShop.js';
 import { FREE_DELIVERY_FROM, PROMO_CODES, calculateTotals, getCartProducts } from '../utils/cartUtils.js';
 import { formatPrice, getImageUrl } from '../utils/productUtils.js';
 
-/*
-  Корзина. В state контекста хранятся только { id, quantity },
-  данные товаров (название, цена, картинка) подставляются из API.
-  Сумма, скидка и доставка считаются в calculateTotals() через reduce.
-*/
 function CartPage() {
   const { products, isLoading, error, reload } = useProducts();
   const { cartItems, changeQuantity, removeFromCart, clearCart, promoCode, applyPromo, resetPromo } = useShop();

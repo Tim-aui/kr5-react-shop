@@ -1,10 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useShop } from '../hooks/useShop.js';
 
-/*
-  Кнопка «В корзину». После нажатия на 1,5 секунды показывает
-  «Добавлено» (как в КР №4). У товаров не в наличии кнопка заблокирована.
-*/
 function AddToCartButton({ product, className = '' }) {
   const { addToCart } = useShop();
   const [isAdded, setIsAdded] = useState(false);
